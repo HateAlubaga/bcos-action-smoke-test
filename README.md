@@ -1,0 +1,1 @@
+# BCOS action smoke test
